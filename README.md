@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 🌮 Little Taco Shop
 Hey there! 👋 Welcome to my Little Taco Shop repository.
 
